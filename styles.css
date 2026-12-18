@@ -1665,3 +1665,63 @@ body.menu-open {
 }
 .video-toggle:hover { background: rgba(16, 16, 16, 0.55); opacity: 1; }
 .video-toggle:focus-visible { opacity: 1; outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 4px #101010; }
+
+/* App Store button (Goodvibes case study, right after the intro) */
+.project-store-btn {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--home-text);
+  color: var(--home-bg);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: opacity .15s ease;
+}
+
+.project-store-btn:hover {
+  opacity: .8;
+}
+
+/* Smaller version of the App Store button, used where the other
+   projects show their "Password" tag (home cards) */
+.project-store-btn--small {
+  padding: 5px 10px;
+  font-size: 12px;
+  line-height: 1;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+/* App Store button: Apple logo + "Download". The logo is sized from the
+   cap height of the label and sits on its baseline, so it reads as
+   optically aligned with the text. */
+.project-store-btn {
+  gap: 10px;
+  padding: 11px 24px;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.project-store-btn .store-btn-icon {
+  width: 13px;
+  height: 17.3px;
+  flex-shrink: 0;
+  transform: translateY(-1.25px);
+}
+
+.project-store-btn--small {
+  gap: 7px;
+  padding: 7px 14px;
+  font-size: 13px;
+  line-height: 16px;
+}
+
+.project-store-btn--small .store-btn-icon {
+  width: 10.6px;
+  height: 14.1px;
+  transform: translateY(-2px);
+}
